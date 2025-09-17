@@ -13,8 +13,5 @@ Features include:
 2. Compile the Java files with FlatLaf library  
 3. Run `ExpenseSplitterApp`  
 
-## Future Improvements
-- Database integration  
-- Mobile app version  
-- More UI enhancements  
+ 
 
